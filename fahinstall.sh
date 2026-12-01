@@ -37,8 +37,7 @@ fi
 
 # Download and install Folding@home client
 echo "Downloading Folding@home client for $ARCH..."
-wget -O latest.deb "https://foldingathome.org{FAH_ARCH}/release/latest.deb"
-
+wget -O latest.deb "https://download.foldingathome.org/releases/public/fah-client/${FAH_ARCH}/release/latest.deb"
 # Extract version from the .deb metadata
 pkg_version=$(dpkg-deb -f ./latest.deb Version)
 echo "Installing Folding@home client ($pkg_version)..."
